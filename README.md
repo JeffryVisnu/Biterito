@@ -27,8 +27,8 @@ Aplikasi web pemesanan makanan untuk **Biterito**, hidangan praktis bergizi seim
 ## 🚀 Menjalankan Secara Lokal
 
 ```bash
-git clone https://github.com/JeffryVisnu/Biterito.git
-cd Biterito
+git clone https://github.com/JeffryVisnu/biterito-food-ordering.git
+cd biterito-food-ordering
 
 composer install
 npm install
